@@ -1,0 +1,12 @@
+[project]
+name = "mathsagent"
+version = "0.1.0"
+description = "Math Agent that uses external MCP tools for calculations"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.11.3",
+    "pydantic-ai>=0.0.14",
+    "groq>=0.25.0",
+    "openai>=1.0.0",
+]
